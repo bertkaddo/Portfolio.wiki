@@ -3,6 +3,8 @@
 Here you can learn a lot about me and all of the things I do beyond what I am able to fit onto a one-page resume. Feel free to check out any page here. If you have any questions about anything, do not hesitate to reach out to me via email (albertaddo1327@gmail.com).
 
 ## About Me
+<img width="665" alt="Screenshot 2025-05-31 at 6 39 58 PM" src="https://github.com/user-attachments/assets/561dc3ed-9619-495c-b44c-0a7a9895233e" />
+
 ### Albert Kwesi Addo, B. S., Expected M. Eng.
 albertaddo1327@gmail.com || aa857@cornell.edu 
 
